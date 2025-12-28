@@ -1,0 +1,32 @@
+{
+    "Test Task": {
+        "name": "Test Task",
+        "description": "This is a test task.",
+        "completed": false
+    },
+    "Duplicate Task": {
+        "name": "Duplicate Task",
+        "description": "First one.",
+        "completed": false
+    },
+    "Single Task": {
+        "name": "Single Task",
+        "description": "Get just this one.",
+        "completed": false
+    },
+    "Update Me": {
+        "name": "Update Me",
+        "description": "Updated description.",
+        "completed": false
+    },
+    "Toggle Me": {
+        "name": "Toggle Me",
+        "description": "Toggle this task.",
+        "completed": false
+    },
+    "Buy flowers": {
+        "name": "Buy flowers",
+        "description": "for flowers shop",
+        "completed": false
+    }
+}
